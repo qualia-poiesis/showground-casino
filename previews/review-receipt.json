@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 100672,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-casino\\dist\\showground-casino.10d",
+    "path": "\\/?/<workspace>/poiesis/showground-casino/dist/showground-casino.10d",
     "sha256": "3882253a703b587fb52e19d9d74796e10fc001965c37e67afa805b8084b800f4"
   },
   "textures": {
