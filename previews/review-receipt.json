@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 103680,
-    "path": "\\\\?\\C:\\github\\poiesis\\showground-casino\\dist\\showground-casino.10d",
+    "path": "showground-casino/dist/showground-casino.10d",
     "sha256": "2a9ffdff1cb326b400a50b3bfc83c22c71cb3a8a73b826fa04a8f222a22ce03c"
   },
   "textures": {
     "asset_key": "outputs/showground-casino.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-casino\\dist\\showground-casino.hmc",
+    "hmc_path": "showground-casino/dist/showground-casino.hmc",
     "hmc_sha256": "2624a2d51727d85fd829d4cb5ec4e96c1b78f89bd9fc324d32a72d427469ad72",
     "requested": 0,
     "resident": 0
