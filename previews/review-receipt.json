@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 984.887939453125,
     "screen_space_ao_available": true,
@@ -60,16 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 100672,
-    "path": "\\/?/<workspace>/poiesis/showground-casino/dist/showground-casino.10d",
-    "sha256": "3882253a703b587fb52e19d9d74796e10fc001965c37e67afa805b8084b800f4"
+    "bytes": 103680,
+    "path": "\\\\?\\C:\\github\\poiesis\\showground-casino\\dist\\showground-casino.10d",
+    "sha256": "2a9ffdff1cb326b400a50b3bfc83c22c71cb3a8a73b826fa04a8f222a22ce03c"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/showground-casino.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\showground-casino\\dist\\showground-casino.hmc",
+    "hmc_sha256": "2624a2d51727d85fd829d4cb5ec4e96c1b78f89bd9fc324d32a72d427469ad72",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 156783,
+      "bytes": 672470,
       "camera_distance_applied": 984.887939453125,
       "camera_distance_requested": 984.887939453125,
       "camera_pitch": 0.2800000011920929,
@@ -80,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "776c33b947df60c9525aef3191ef831622cb93fadf4dbf2f7c9ffb8384c525d1",
-      "width": 2048
+      "height": 768,
+      "sha256": "193e90c8f32730571526a18a13d3016e43cbc28bb9dfd99d5abee256e7b5f799",
+      "width": 768
     },
     {
-      "bytes": 113772,
+      "bytes": 663328,
       "camera_distance_applied": 984.887939453125,
       "camera_distance_requested": 984.887939453125,
       "camera_pitch": 0.11999999731779099,
@@ -96,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "67951fe804fd0b7fe5d1697fad2a4e9946dbe287f252c0ee243be21cce7b509e",
-      "width": 2048
+      "height": 768,
+      "sha256": "c729ce7d71e9ac4bcea4500b0461b651107acb8342af5b7d31cf1b64625341b6",
+      "width": 768
     },
     {
-      "bytes": 110392,
+      "bytes": 663287,
       "camera_distance_applied": 984.887939453125,
       "camera_distance_requested": 984.887939453125,
       "camera_pitch": 0.11999999731779099,
@@ -112,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "d22284fd6469f5e769ae4d9b94e3770a20c1f12f2411b771e09da6e35036b58a",
-      "width": 2048
+      "height": 768,
+      "sha256": "5d0d9cd8f1666062c8c56dea2a7de062d33ae538990a210d222360f24eeb047d",
+      "width": 768
     }
   ]
 }
